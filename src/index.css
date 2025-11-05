@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+.slideUp{
+  animation: slideUpAnimation 1s ease-in-out forwards;
+}
+
+@keyframes slideUpAnimation{
+  0%{
+    transform: translateY(100px);
+    filter: blur(20px);
+  }
+  100%{
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
